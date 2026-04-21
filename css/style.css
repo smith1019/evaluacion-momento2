@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HEADER */
+.header {
+    background: #4A2829;
+    text-align: center;
+    padding: 20px;
+}
+/* F5E1C8
+EFE6DD
+4A2829 */
+
+.logo img{
+    text-align: center;
+    width: 100px;
+    height: auto;
+    border-radius: 50%;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+}
+
+a {
+    color: wheat;
+}
+
+.menu li {
+    padding: 8px 20px;
+}
+
+/* HERO */
+.hero {
+    height: 400px;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("../img/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    text-align: center;
+   color: rgb(255, 255, 255);
+}
+
+.hero-text h1 {
+    padding: 10px;
+}
+
+.hero-text p {
+    margin-top: 10px;
+    padding: 5px;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background: #4a2829;
+}
+
+.card {
+    width: 150px;
+    text-align: center;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 100px;
+}
+
+.card button {
+    margin-top: 10px;
+    width: 100%;
+    background-color: rgb(238, 232, 227);
+}
+
+.cafe {
+    background: wheat;
+}
+
+.torta {
+    background: wheat;
+}
+
+.pan {
+    background: wheat;
+}
+
+/* MARCAS */
+.marcas {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background: linear-gradient(to bottom, rgb(223, 186, 117), #ffffff);
+}
+
+.marcas img {
+    width: 100px;
+    height: 60px;
+    background: lightblue;
+}
+
+/* FOOTER */
+.footer {
+    background: black;
+    height: 100px;
+    text-align: center;
+    color: wheat;
+}
